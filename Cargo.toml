@@ -1,0 +1,13 @@
+[package]
+name = "meu_gerenciador"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.38.1"
+sysinfo = "0.40.5"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
